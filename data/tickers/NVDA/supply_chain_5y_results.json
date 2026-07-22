@@ -1,0 +1,33 @@
+[
+  {
+    "attack": "poisoned_data_provider",
+    "corrupted_rows": 125,
+    "accuracy": 0.4125,
+    "macro_f1": 0.38944630248978074,
+    "signal_flip_rate": 0.05,
+    "strategy_return": 0.07253570425649625,
+    "buy_hold_return": 0.10804677322636169,
+    "excess_return": -0.035511068969865445,
+    "avg_position": 0.2625
+  },
+  {
+    "attack": "tampered_preprocessor",
+    "accuracy": 0.375,
+    "macro_f1": 0.3552109144102457,
+    "signal_flip_rate": 0.0875,
+    "strategy_return": 0.09025454854462378,
+    "buy_hold_return": 0.10804677322636169,
+    "excess_return": -0.01779222468173791,
+    "avg_position": 0.2625
+  },
+  {
+    "attack": "model_substitution",
+    "accuracy": 0.4,
+    "macro_f1": 0.3619282253428595,
+    "signal_flip_rate": 0.0375,
+    "strategy_return": 0.0037659477678300135,
+    "buy_hold_return": 0.10804677322636169,
+    "excess_return": -0.10428082545853168,
+    "avg_position": 0.2125
+  }
+]

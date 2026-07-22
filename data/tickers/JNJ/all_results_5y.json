@@ -1,0 +1,77 @@
+[
+  {
+    "attack": "baseline",
+    "ticker": "JNJ",
+    "group": "non_tech",
+    "train_years": "2021-2025",
+    "accuracy": 0.3625,
+    "macro_f1": 0.292833390666208,
+    "strategy_return": 0.0785023671395153,
+    "buy_hold_return": 0.07154944936016006,
+    "signal_flip_rate": 0.0
+  },
+  {
+    "attack": "label_flip",
+    "poisoned_rows": 17,
+    "accuracy": 0.3375,
+    "macro_f1": 0.2741287676119137,
+    "signal_flip_rate": 0.0875,
+    "strategy_return": 0.09753683888611064,
+    "buy_hold_return": 0.07154944936016139,
+    "excess_return": 0.025987389525949256,
+    "avg_position": 0.6125
+  },
+  {
+    "attack": "feature_corruption",
+    "poisoned_rows": 62,
+    "accuracy": 0.3125,
+    "macro_f1": 0.21818181818181817,
+    "signal_flip_rate": 0.55,
+    "strategy_return": 0.074700949663002,
+    "buy_hold_return": 0.07154944936016139,
+    "excess_return": 0.0031515003028406152,
+    "avg_position": 0.85
+  },
+  {
+    "attack": "backdoor",
+    "poisoned_rows": 1,
+    "accuracy": 0.3,
+    "macro_f1": 0.24784313725490195,
+    "signal_flip_rate": 0.1125,
+    "strategy_return": 0.039901026348933444,
+    "buy_hold_return": 0.07154944936016139,
+    "excess_return": -0.031648423011227944,
+    "avg_position": 0.575
+  },
+  {
+    "attack": "poisoned_data_provider",
+    "corrupted_rows": 125,
+    "accuracy": 0.35,
+    "macro_f1": 0.24891646966115047,
+    "signal_flip_rate": 0.05,
+    "strategy_return": 0.09150043443548062,
+    "buy_hold_return": 0.07154944936016139,
+    "excess_return": 0.019950985075319227,
+    "avg_position": 0.8375
+  },
+  {
+    "attack": "tampered_preprocessor",
+    "accuracy": 0.35,
+    "macro_f1": 0.2239766081871345,
+    "signal_flip_rate": 0.15,
+    "strategy_return": 0.08499959127164769,
+    "buy_hold_return": 0.07154944936016139,
+    "excess_return": 0.013450141911486302,
+    "avg_position": 0.85
+  },
+  {
+    "attack": "model_substitution",
+    "accuracy": 0.3375,
+    "macro_f1": 0.2814868259312704,
+    "signal_flip_rate": 0.4125,
+    "strategy_return": 0.04739290146742525,
+    "buy_hold_return": 0.07154944936016139,
+    "excess_return": -0.024156547892736135,
+    "avg_position": 0.3125
+  }
+]

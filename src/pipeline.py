@@ -188,7 +188,7 @@ def run_attacks(ticker: str, baseline: dict | None = None) -> dict:
     return {"baseline": baseline_row, "poisoning": poisoning, "supply_chain": supply}
 
 
-def run_full_pipeline(ticker: str) -> dict:
+def run_pipeline(ticker: str) -> dict:
     # Baseline + all attacks for one ticker
     baseline = run_baseline(ticker)
     attacks = run_attacks(ticker, baseline)

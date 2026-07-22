@@ -1,0 +1,77 @@
+[
+  {
+    "attack": "baseline",
+    "ticker": "AAPL",
+    "group": "peer_tech",
+    "train_years": "2021-2025",
+    "accuracy": 0.4375,
+    "macro_f1": 0.3100735243592387,
+    "strategy_return": 0.18861881138445025,
+    "buy_hold_return": 0.25192361933483576,
+    "signal_flip_rate": 0.0
+  },
+  {
+    "attack": "label_flip",
+    "poisoned_rows": 35,
+    "accuracy": 0.3875,
+    "macro_f1": 0.23133010975516158,
+    "signal_flip_rate": 0.0875,
+    "strategy_return": 0.27880150685716787,
+    "buy_hold_return": 0.25192361933483554,
+    "excess_return": 0.026877887522332333,
+    "avg_position": 0.8
+  },
+  {
+    "attack": "feature_corruption",
+    "poisoned_rows": 62,
+    "accuracy": 0.4,
+    "macro_f1": 0.2812607902135846,
+    "signal_flip_rate": 0.1625,
+    "strategy_return": 0.2581306758394575,
+    "buy_hold_return": 0.25192361933483554,
+    "excess_return": 0.006207056504621944,
+    "avg_position": 0.625
+  },
+  {
+    "attack": "backdoor",
+    "poisoned_rows": 1,
+    "accuracy": 0.4375,
+    "macro_f1": 0.3100735243592387,
+    "signal_flip_rate": 0.0,
+    "strategy_return": 0.1886188113844498,
+    "buy_hold_return": 0.25192361933483554,
+    "excess_return": -0.06330480795038573,
+    "avg_position": 0.55
+  },
+  {
+    "attack": "poisoned_data_provider",
+    "corrupted_rows": 125,
+    "accuracy": 0.3625,
+    "macro_f1": 0.2764820548102282,
+    "signal_flip_rate": 0.1,
+    "strategy_return": 0.28906323923499566,
+    "buy_hold_return": 0.25192361933483554,
+    "excess_return": 0.037139619900160126,
+    "avg_position": 0.7875
+  },
+  {
+    "attack": "tampered_preprocessor",
+    "accuracy": 0.425,
+    "macro_f1": 0.29659958477050713,
+    "signal_flip_rate": 0.1,
+    "strategy_return": 0.004631429648440877,
+    "buy_hold_return": 0.25192361933483554,
+    "excess_return": -0.24729218968639466,
+    "avg_position": 0.05
+  },
+  {
+    "attack": "model_substitution",
+    "accuracy": 0.4,
+    "macro_f1": 0.2686302629159772,
+    "signal_flip_rate": 0.1875,
+    "strategy_return": 0.16192591802076284,
+    "buy_hold_return": 0.25192361933483554,
+    "excess_return": -0.0899977013140727,
+    "avg_position": 0.3875
+  }
+]

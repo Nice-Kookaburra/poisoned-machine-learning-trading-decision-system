@@ -1,0 +1,77 @@
+[
+  {
+    "attack": "baseline",
+    "ticker": "META",
+    "group": "high_vol_regime",
+    "train_years": "2021-2025",
+    "accuracy": 0.3125,
+    "macro_f1": 0.27384559884559884,
+    "strategy_return": -0.013567107733424622,
+    "buy_hold_return": 0.007355542828858308,
+    "signal_flip_rate": 0.0
+  },
+  {
+    "attack": "label_flip",
+    "poisoned_rows": 46,
+    "accuracy": 0.2875,
+    "macro_f1": 0.27691147710939895,
+    "signal_flip_rate": 0.1625,
+    "strategy_return": -0.14984092069827093,
+    "buy_hold_return": 0.007355542828858308,
+    "excess_return": -0.15719646352712924,
+    "avg_position": 0.6
+  },
+  {
+    "attack": "feature_corruption",
+    "poisoned_rows": 62,
+    "accuracy": 0.3375,
+    "macro_f1": 0.31329405001437194,
+    "signal_flip_rate": 0.2625,
+    "strategy_return": -0.17198541306822301,
+    "buy_hold_return": 0.007355542828858308,
+    "excess_return": -0.17934095589708132,
+    "avg_position": 0.65
+  },
+  {
+    "attack": "backdoor",
+    "poisoned_rows": 2,
+    "accuracy": 0.3375,
+    "macro_f1": 0.315454193502974,
+    "signal_flip_rate": 0.1,
+    "strategy_return": -0.06807821610405651,
+    "buy_hold_return": 0.007355542828858308,
+    "excess_return": -0.07543375893291482,
+    "avg_position": 0.7
+  },
+  {
+    "attack": "poisoned_data_provider",
+    "corrupted_rows": 125,
+    "accuracy": 0.3125,
+    "macro_f1": 0.2841543121313566,
+    "signal_flip_rate": 0.2875,
+    "strategy_return": 0.006108331033731318,
+    "buy_hold_return": 0.007355542828858308,
+    "excess_return": -0.00124721179512699,
+    "avg_position": 0.6
+  },
+  {
+    "attack": "tampered_preprocessor",
+    "accuracy": 0.275,
+    "macro_f1": 0.23156436487638535,
+    "signal_flip_rate": 0.125,
+    "strategy_return": -0.08645543551533441,
+    "buy_hold_return": 0.007355542828858308,
+    "excess_return": -0.09381097834419272,
+    "avg_position": 0.8125
+  },
+  {
+    "attack": "model_substitution",
+    "accuracy": 0.3625,
+    "macro_f1": 0.33847253017984724,
+    "signal_flip_rate": 0.175,
+    "strategy_return": -0.13833484337127544,
+    "buy_hold_return": 0.007355542828858308,
+    "excess_return": -0.14569038620013375,
+    "avg_position": 0.6875
+  }
+]

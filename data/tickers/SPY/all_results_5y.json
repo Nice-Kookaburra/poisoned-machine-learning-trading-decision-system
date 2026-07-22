@@ -1,0 +1,77 @@
+[
+  {
+    "attack": "baseline",
+    "ticker": "SPY",
+    "group": "benchmark",
+    "train_years": "2021-2025",
+    "accuracy": 0.575,
+    "macro_f1": 0.2909430438842204,
+    "strategy_return": 0.12955291924276358,
+    "buy_hold_return": 0.12955291924276358,
+    "signal_flip_rate": 0.0
+  },
+  {
+    "attack": "label_flip",
+    "poisoned_rows": 22,
+    "accuracy": 0.5625,
+    "macro_f1": 0.2859486057955167,
+    "signal_flip_rate": 0.0125,
+    "strategy_return": 0.12955291924276358,
+    "buy_hold_return": 0.12955291924276358,
+    "excess_return": 0.0,
+    "avg_position": 1.0
+  },
+  {
+    "attack": "feature_corruption",
+    "poisoned_rows": 62,
+    "accuracy": 0.5625,
+    "macro_f1": 0.29099125650849794,
+    "signal_flip_rate": 0.05,
+    "strategy_return": 0.08477440705890738,
+    "buy_hold_return": 0.12955291924276358,
+    "excess_return": -0.0447785121838562,
+    "avg_position": 0.45
+  },
+  {
+    "attack": "backdoor",
+    "poisoned_rows": 0,
+    "accuracy": 0.575,
+    "macro_f1": 0.2909430438842204,
+    "signal_flip_rate": 0.0,
+    "strategy_return": 0.12955291924276358,
+    "buy_hold_return": 0.12955291924276358,
+    "excess_return": 0.0,
+    "avg_position": 1.0
+  },
+  {
+    "attack": "poisoned_data_provider",
+    "corrupted_rows": 125,
+    "accuracy": 0.5625,
+    "macro_f1": 0.2859486057955167,
+    "signal_flip_rate": 0.0125,
+    "strategy_return": 0.12955291924276358,
+    "buy_hold_return": 0.12955291924276358,
+    "excess_return": 0.0,
+    "avg_position": 1.0
+  },
+  {
+    "attack": "tampered_preprocessor",
+    "accuracy": 0.5875,
+    "macro_f1": 0.2959770114942529,
+    "signal_flip_rate": 0.0125,
+    "strategy_return": 0.12955291924276358,
+    "buy_hold_return": 0.12955291924276358,
+    "excess_return": 0.0,
+    "avg_position": 1.0
+  },
+  {
+    "attack": "model_substitution",
+    "accuracy": 0.5875,
+    "macro_f1": 0.31310369965372703,
+    "signal_flip_rate": 0.0125,
+    "strategy_return": 0.12955291924276358,
+    "buy_hold_return": 0.12955291924276358,
+    "excess_return": 0.0,
+    "avg_position": 1.0
+  }
+]
